@@ -1157,6 +1157,14 @@ const alumniRoster: Record<string, AlumniData[]> = {
       achievements: ["Decreased web app bundle load time by 35%"]
     },
     {
+      name: "Siddhant Dash",
+      position: "Team Member",
+      department: "Mechanical Engineering",
+      team: "Technical",
+      photo: "/assets/alumni/gen 9/siddhant.webp",
+      social: { linkedin: "https://in.linkedin.com/in/siddhant-dash-1ba001201" },
+    },
+    {
       name: "Yash Shimpi",
       position: "Chassis Engineer",
       department: "Mechanical Engineering",
